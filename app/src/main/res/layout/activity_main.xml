@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <!-- Bước 1: Nhập từng người -->
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Bước 1: Nhập từng người" android:textStyle="bold" android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/edtHoTenNguoi103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Họ và tên"/>
+
+        <EditText
+            android:id="@+id/edtNgaySinhNguoi103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Ngày sinh (dd/MM/yyyy)"/>
+
+        <EditText
+            android:id="@+id/edtNgheNguoi103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Nghề nghiệp"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/btnThemNguoi103"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Thêm người"/>
+            <Button
+                android:id="@+id/btnXoaDSNguoi103"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Xóa DS tạm"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDanhSachNguoiTam103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="8dp" android:textSize="14sp"
+            android:text="Danh sách người tạm: (0)"/>
+
+        <View android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <!-- Bước 2: Chốt hộ -->
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Bước 2: Chốt hộ" android:textStyle="bold" android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/edtSoNha103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Số nhà"/>
+
+        <Button
+            android:id="@+id/btnChotHo103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Chốt hộ (từ DS tạm)"/>
+
+        <View android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <!-- Tính năng xem -->
+        <Button
+            android:id="@+id/btnAll103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Hiển thị tất cả hộ"/>
+
+        <Button
+            android:id="@+id/btnTim80Tuoi103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Hộ có người 80 tuổi năm nay"/>
+
+        <TextView
+            android:id="@+id/tvKetQua103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="8dp" android:textSize="14sp"/>
+    </LinearLayout>
+</ScrollView>
